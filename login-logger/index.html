@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Rendszernapló</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="app">
+      <h1>System Access Log</h1>
+      
+      <div id="log-container"></div>
+
+      <form id="login-form">
+        <div class="input-group">
+          <input type="text" id="username" placeholder="Felhasználónév" required>
+          <input type="password" id="password" placeholder="Jelszó" required>
+          <button type="submit">Login</button>
+        </div>
+      </form>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
